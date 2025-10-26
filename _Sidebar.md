@@ -1,3 +1,7 @@
+
+[[Agile](url)](https://github.com/terseadev/TestBDD/wiki/Agile-method)
+
+
 Daily Standup (Daily Scrum)
 Description: A brief, daily meeting where development team members provide updates on their progress, discuss any obstacles, and coordinate their efforts. It is a standing meeting to keep it short and focused.
 
